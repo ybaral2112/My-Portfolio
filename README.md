@@ -1,22 +1,32 @@
-# React + Vite
+# 🌐 My Cloud Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal **portfolio website**, designed and developed using **HTML, CSS, and JavaScript (React)**.  
+It showcases my projects, skills, and contact information.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
+🔗 **Hosted on AWS S3 (Free Tier)**  
+👉 [View Live Portfolio](http://yamuna-portfolio.s3-website-ap-south-1.amazonaws.com)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **Frontend:** HTML, CSS, JavaScript (React)
+- **Cloud Platform:** AWS Free Tier
+- **Services Used:**
+  - Amazon S3 → Static Website Hosting  
+  - (Optional: CloudFront → For CDN and HTTPS — to be added later)
 
+---
 
-# Portfolio Website
+## ☁️ AWS Deployment Steps
+1. Created an **S3 bucket** for static hosting.  
+2. Uploaded build files (`index.html`, CSS, JS).  
+3. Enabled **Static Website Hosting** in S3 properties.  
+4. Configured **Bucket Policy** for public read access.  
+5. Tested and shared public endpoint link.
 
-## Live Demo
-[View Portfolio](http://yamuna-portfolio.s3-website.ap-south-1.amazonaws.com)
+---
 
-## Tech Stack
-- React (Vite)
-- AWS S3 (Static Hosting)
+## 📦 Folder Structure
