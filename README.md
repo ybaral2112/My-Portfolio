@@ -29,4 +29,4 @@ It showcases my projects, skills, and contact information.
 
 ---
 
-## 📦 Folder Structure
+
